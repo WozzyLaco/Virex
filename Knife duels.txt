@@ -1,7 +1,3 @@
--- ================================================
--- VIREX UI | Knife Duels Fixed & Enhanced Script
--- Developer: develop:virex
--- ================================================
 
 local CoreGui = game:GetService("CoreGui")
 local TweenService = game:GetService("TweenService")
